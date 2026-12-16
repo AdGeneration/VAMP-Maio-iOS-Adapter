@@ -21,7 +21,7 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/imobile/MaioSDK-v2-iOS",
-            exact: "2.2.3"
+            exact: "2.2.4"
         ),
     ],
     targets: [
@@ -38,7 +38,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "VAMPMaioAdapter",
-            url: "https://github.com/AdGeneration/VAMP-Maio-iOS-Adapter/releases/download/2.2.300/VAMPMaioAdapter-v2.2.300.zip",
-            checksum: "a75d3f86427fd20a2d49a0937f538f94837715cd4431760c142fe307c67a5888")
+            url: "https://github.com/AdGeneration/VAMP-Maio-iOS-Adapter/releases/download/2.2.400/VAMPMaioAdapter-v2.2.400.zip",
+            checksum: "cfbea6ef5f1e977f8330078359aba6d749b6971d809624c4b5eebcc627558732")
     ]
 )
